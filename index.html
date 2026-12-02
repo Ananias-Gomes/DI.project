@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B2A5B" />
+    <meta name="description" content="Mapa de Progresso de Inglês: acompanhe as competências, compare resultados mensais e identifique prioridades de aprendizagem." />
+    <title>askfor.project — Mapa de Progresso de Inglês</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('askfor.theme');
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.setAttribute('data-tema', savedTheme || (systemDark ? 'escuro' : 'claro'));
+          if (localStorage.getItem('askfor.colorblind') === 'true') {
+            document.documentElement.setAttribute('data-daltonismo', 'ativo');
+          }
+          var scale = localStorage.getItem('askfor.fontScale');
+          if (scale) document.documentElement.style.fontSize = scale + '%';
+        } catch (_) {
+          document.documentElement.setAttribute('data-tema', 'claro');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/DI.project/assets/index-Bpv4U3pQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/DI.project/assets/index-B1eaWl2Z.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
